@@ -1,11 +1,9 @@
+import HeroPageLayout from "./layouts/HeroPageLayout"
+
 function App() {
 
   return (
-    <>
-    <h1>
-      Hello World
-    </h1>
-    </>
+    <HeroPageLayout />
   )
 }
 
